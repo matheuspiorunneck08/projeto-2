@@ -1,4 +1,37 @@
 *{
-    margin:0;
-    padding:0;
+    margin:10px;//REMOVE O ESPAÇO EXTERNO
+    padding:0;//REMOVE O ESPAÇO INTERNO
+    box-sizing:bordex-box;//largura/ altura do elemento evitando que o elemento estore
+}
+
+// a imagem muda em sentido horario ex: 10px 20px 30px 10px
+
+
+body{
+
+    background-image:linear-gradient(to right purple,blue);
+}
+
+#texto1{
+    color:red;
+    font-size:50px;
+}
+
+#texto2{
+    color:blue;
+    font-size:80px;
+
+}
+
+
+.texto{
+    color:blue;
+    font-size:40px;
+    fonnt-family:"Arial";
+}
+
+.texto{
+    color:red;
+    font-size:60px;
+    fonnt-family:"arial";
 }
